@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "atalass_client",
+  "version": "${version}",
+  "name": "Atalass Client",
+  "description": "Atalass Client: все моды в одном jar. Меню открывается только сочетанием - + =.",
+  "authors": ["Atalass"],
+  "environment": "client",
+  "entrypoints": { "client": ["atalass.client.AtalassClient"] },
+  "jars": [
+    { "file": "META-INF/jars/chunkhelper-1_0_2-nokeys.jar" },
+    { "file": "META-INF/jars/p5glow-by-Atalass-1_3_0-nokeys.jar" },
+    { "file": "META-INF/jars/Chat-Heads.jar" },
+    { "file": "META-INF/jars/Sodium-optifine-0_8_14_mc1_21_11.jar" },
+    { "file": "META-INF/jars/mystmod-1_0_0.jar" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
